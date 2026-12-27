@@ -14,16 +14,16 @@
 | [TC-002](../Manual-Testing/Test-Cases/TC-002-invalid-password.md) | Logowanie nieprawidłowym hasłem | PASS | W zapisanym wyniku logowanie zostało odrzucone. |
 | [TC-003](../Manual-Testing/Test-Cases/TC-003-empty-username.md) | Logowanie bez loginu | PASS* | Zapisano brak możliwości zalogowania; dokładny tekst komunikatu nie został zanotowany. |
 | [TC-004](../Manual-Testing/Test-Cases/TC-004-empty-password.md) | Logowanie bez hasła | PASS* | Zapisano brak możliwości zalogowania; dokładny tekst komunikatu nie został zanotowany. |
-| [TC-005](../Manual-Testing/Test-Cases/TC-005-logout.md) | Wylogowanie | NOT RUN | Do wykonania |
+| [TC-005](../Manual-Testing/Test-Cases/TC-005-logout.md) | Wylogowanie | PASS | Tester potwierdził, że wylogowanie zadziałało. |
 | [TC-006](../Manual-Testing/Test-Cases/TC-006-add-to-cart.md) | Dodanie produktu do koszyka | NOT RUN | Do wykonania |
 | [TC-007](../Manual-Testing/Test-Cases/TC-007-remove-from-cart.md) | Usunięcie produktu z koszyka | NOT RUN | Do wykonania |
 | [TC-008](../Manual-Testing/Test-Cases/TC-008-product-sorting.md) | Sortowanie produktów po cenie | NOT RUN | Do wykonania |
 
 ## Podsumowanie
-- PASS: 4
+- PASS: 5
 - FAIL: 0
 - BLOCKED: 0
-- NOT RUN: 4
+- NOT RUN: 3
 
 \* Dla TC-003 i TC-004 wynik potwierdza zablokowanie logowania, ale nie zawiera dokładnej treści komunikatu. Przy kolejnym uruchomieniu warto zapisać komunikat dosłownie i dołączyć zrzut ekranu.
 
