@@ -4,7 +4,7 @@
 - **Moduł:** Produkty / koszyk
 - **Typ:** Funkcjonalny, pozytywny
 - **Priorytet:** High
-- **Status wykonania:** NOT RUN
+- **Status wykonania:** PASS
 
 ## Cel
 Sprawdzenie, czy użytkownik może dodać produkt do koszyka.
@@ -25,7 +25,7 @@ Sprawdzenie, czy użytkownik może dodać produkt do koszyka.
 Licznik koszyka zwiększa się o jeden, a wybrany produkt jest widoczny na stronie koszyka z prawidłową nazwą i ceną.
 
 ## Rzeczywisty rezultat
-Nie wykonano.
+Produkt **Sauce Labs Backpack** został dodany do koszyka. Licznik koszyka pokazuje wartość **1**, a na stronie koszyka widoczna jest nazwa produktu i cena **$29.99**. Wynik potwierdzono zrzutem ekranu.
 
 ## Status
-NOT RUN
+PASS
