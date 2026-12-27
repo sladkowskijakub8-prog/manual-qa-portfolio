@@ -16,14 +16,14 @@
 | [TC-004](../Manual-Testing/Test-Cases/TC-004-empty-password.md) | Logowanie bez hasła | PASS* | Zapisano brak możliwości zalogowania; dokładny tekst komunikatu nie został zanotowany. |
 | [TC-005](../Manual-Testing/Test-Cases/TC-005-logout.md) | Wylogowanie | PASS | Tester potwierdził, że wylogowanie zadziałało. |
 | [TC-006](../Manual-Testing/Test-Cases/TC-006-add-to-cart.md) | Dodanie produktu do koszyka | PASS | Sauce Labs Backpack widoczny w koszyku, licznik = 1, cena $29.99; potwierdzono zrzutem ekranu. |
-| [TC-007](../Manual-Testing/Test-Cases/TC-007-remove-from-cart.md) | Usunięcie produktu z koszyka | NOT RUN | Do wykonania |
+| [TC-007](../Manual-Testing/Test-Cases/TC-007-remove-from-cart.md) | Usunięcie produktu z koszyka | PASS | Tester potwierdził pomyślne usunięcie produktu z koszyka. |
 | [TC-008](../Manual-Testing/Test-Cases/TC-008-product-sorting.md) | Sortowanie produktów po cenie | NOT RUN | Do wykonania |
 
 ## Podsumowanie
-- PASS: 6
+- PASS: 7
 - FAIL: 0
 - BLOCKED: 0
-- NOT RUN: 2
+- NOT RUN: 1
 
 \* Dla TC-003 i TC-004 wynik potwierdza zablokowanie logowania, ale nie zawiera dokładnej treści komunikatu. Przy kolejnym uruchomieniu warto zapisać komunikat dosłownie i dołączyć zrzut ekranu.
 
