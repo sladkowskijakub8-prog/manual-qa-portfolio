@@ -1,51 +1,52 @@
-# Test Plan – SauceDemo Login
+# Test Plan – SauceDemo Web Application
 
 ## 1. Cel
-Celem testów jest sprawdzenie podstawowej funkcjonalności logowania w demonstracyjnej aplikacji SauceDemo.
+Celem projektu jest praktyczne przećwiczenie testowania manualnego aplikacji webowej SauceDemo: logowania, listy produktów, koszyka i podstawowej nawigacji.
 
-## 2. Zakres testów
-W zakresie:
-- logowanie prawidłowymi danymi,
-- logowanie nieprawidłowym hasłem,
-- próba logowania z pustym loginem,
-- próba logowania z pustym hasłem,
-- weryfikacja komunikatów i zachowania formularza.
-
-Poza zakresem: testy wydajnościowe, obciążeniowe, bezpieczeństwa, API oraz szerokie testy kompatybilności.
-
-## 3. Środowisko
+## 2. Aplikacja i zakres
 - Aplikacja: https://www.saucedemo.com/
-- Przeglądarka: Google Chrome
-- Urządzenie / system: wpisz faktycznie używane urządzenie i system przed wykonaniem testów.
+- Zakres: logowanie, walidacja danych, wylogowanie, dodawanie i usuwanie produktów z koszyka, sortowanie listy produktów.
+- Poza zakresem: testy wydajnościowe, obciążeniowe, bezpieczeństwa, API oraz pełna macierz kompatybilności.
 
-## 4. Dane testowe
-- Poprawny użytkownik: standard_user
-- Poprawne hasło: secret_sauce
-- Nieprawidłowe hasło: wrongpassword
-- Puste wartości: zgodnie z danym przypadkiem testowym.
+## 3. Przypadki testowe
+| ID | Obszar | Scenariusz | Status |
+|---|---|---|---|
+| TC-001 | Login | Prawidłowe dane | PASS – wynik zapisany w przypadku |
+| TC-002 | Login | Nieprawidłowe hasło | PASS – wynik zapisany w przypadku |
+| TC-003 | Login | Pusty login | PASS – wynik zapisany w przypadku |
+| TC-004 | Login | Puste hasło | PASS – wynik zapisany w przypadku |
+| TC-005 | Sesja | Wylogowanie | NOT RUN |
+| TC-006 | Koszyk | Dodanie produktu | NOT RUN |
+| TC-007 | Koszyk | Usunięcie produktu | NOT RUN |
+| TC-008 | Produkty | Sortowanie po cenie rosnąco | NOT RUN |
 
-Są to dane demonstracyjne przeznaczone do ćwiczeń.
+## 4. Środowisko testowe
+Dla TC-001–TC-004 w dokumentacji zapisano Android i Google Chrome na smartfonie. Dokładny model urządzenia, wersja systemu i przeglądarki nie zostały zapisane. Dla kolejnych testów należy wpisać faktycznie używane środowisko.
 
-## 5. Podejście testowe
-Testy manualne wykonuj krok po kroku zgodnie z przypadkami w katalogu `Manual-Testing/Test-Cases`. Porównaj wynik rzeczywisty z oczekiwanym. Każdą niezgodność udokumentuj jako defekt.
+## 5. Dane testowe
+Dane demonstracyjne znajdują się w [Test Data](../Test-Data/Test-Data-SauceDemo.md). Podstawowe konto: `standard_user` / `secret_sauce`.
 
-## 6. Kryteria rozpoczęcia
+## 6. Podejście
+Testy manualne wykonywane krok po kroku. Dla każdego przypadku należy porównać wynik rzeczywisty z oczekiwanym i zapisać status. Niezgodność należy opisać w osobnym zgłoszeniu błędu.
+
+## 7. Kryteria rozpoczęcia
 - Strona jest dostępna.
 - Tester ma przeglądarkę i dostęp do Internetu.
-- Przypadki testowe i dane testowe są przygotowane.
+- Dane i przypadki testowe są przygotowane.
 
-## 7. Kryteria zakończenia
-- Każdy zaplanowany przypadek ma uzupełniony status.
+## 8. Kryteria zakończenia
+- Każdy przypadek ma status PASS, FAIL, BLOCKED lub NOT RUN.
 - Wyniki rzeczywiste są zapisane.
-- Wykryte defekty mają osobne zgłoszenia.
-- Niewykonane testy są oznaczone jako NOT RUN.
+- Każdy potwierdzony defekt ma zgłoszenie.
+- Retesty są odnotowane.
 
-## 8. Ryzyka
-- Niedostępność aplikacji demonstracyjnej.
-- Zmiany w interfejsie aplikacji.
-- Różnice wynikające z urządzenia lub przeglądarki.
+## 9. Ryzyka i ograniczenia
+- Aplikacja demonstracyjna może ulec zmianie lub być niedostępna.
+- Zachowanie może różnić się zależnie od urządzenia i przeglądarki.
+- Niepełne dane środowiskowe ograniczają możliwość odtworzenia testu przez inną osobę.
 
-## 9. Rezultaty
-- Uzupełniony rejestr wykonania testów.
-- Przypadki testowe z wynikami.
-- Zgłoszenia defektów, jeśli zostaną wykryte.
+## 10. Artefakty
+- Przypadki testowe: `Manual-Testing/Test-Cases/`
+- Rejestr wykonania: [Test Execution Log](../Test-Execution/Test-Execution-Log.md)
+- Szablon zgłoszenia: [Bug Report Template](../Bug-Reports/BUG-REPORT-TEMPLATE.md)
+- Rejestr defektów: [Bug Log](../Bug-Reports/BUG-LOG.md)
