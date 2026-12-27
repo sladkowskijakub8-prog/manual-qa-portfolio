@@ -1,49 +1,89 @@
 # Manual QA Portfolio – Jakub Sładkowski
 
-[Polska wersja](#pl) | [English version](#en)
+**Junior QA Tester | Manual Testing | Test Documentation**
 
-<a id="pl"></a>
-## 🇵🇱 Portfolio Junior QA Tester
+[🇵🇱 Polski](#polski) | [🇬🇧 English](#english)
 
-Cześć! Nazywam się Jakub i rozwijam umiejętności w obszarze **Manual Software Testing**. To repozytorium zawiera moje ćwiczenia praktyczne z testowania aplikacji webowych.
+<a id="polski"></a>
+## 🇵🇱 O portfolio
 
-### Zawartość
-- [Przypadki testowe](Manual-Testing/Test-Cases/) – scenariusze testowe procesu logowania w SauceDemo.
-- [Plan testów](Test-Plan/Test-Plan-SauceDemo.md) – zakres, podejście, środowisko i kryteria testowania.
-- [Rejestr wykonania](Test-Execution/Test-Execution-Log.md) – statusy i wyniki testów.
-- [Szablon zgłoszenia błędu](Bug-Reports/BUG-REPORT-TEMPLATE.md) – struktura raportowania defektów.
+To repozytorium prezentuje moje ćwiczenia praktyczne z testowania manualnego aplikacji webowej **SauceDemo**. Dokumentuję przypadki testowe, plan testów, wyniki wykonania oraz sposób raportowania defektów.
+
+### Projekt: SauceDemo
+Testowane obszary:
+- logowanie – dane prawidłowe, nieprawidłowe i puste pola,
+- wylogowanie,
+- dodawanie i usuwanie produktów z koszyka,
+- sortowanie produktów.
+
+### Dokumentacja
+| Obszar | Zawartość |
+|---|---|
+| [Test Cases](Manual-Testing/Test-Cases/) | 8 przypadków testowych |
+| [Test Plan](Test-Plan/Test-Plan-SauceDemo.md) | Cel, zakres, środowisko, podejście i kryteria |
+| [Test Execution](Test-Execution/Test-Execution-Log.md) | Statusy i podsumowanie wykonania |
+| [Test Data](Test-Data/Test-Data-SauceDemo.md) | Dane demonstracyjne |
+| [Bug Report Template](Bug-Reports/BUG-REPORT-TEMPLATE.md) | Szablon zgłoszenia defektu |
+| [Bug Log](Bug-Reports/BUG-LOG.md) | Rejestr potwierdzonych defektów |
+
+### Umiejętności ćwiczone w projekcie
+- tworzenie przypadków testowych,
+- testowanie pozytywne i negatywne,
+- testowanie funkcjonalne formularzy,
+- porównywanie wyników oczekiwanych i rzeczywistych,
+- raportowanie defektów,
+- dokumentowanie testów w Markdown i GitHub.
 
 ### Narzędzia
-Manual Testing · Git · GitHub · Markdown · Google Chrome · SauceDemo
+- Manual Testing
+- GitHub
+- Markdown
+- Google Chrome
+- SauceDemo
 
-### Zakres ćwiczeń
-Testy pozytywne i negatywne, walidacja formularzy, komunikaty błędów, dokumentowanie przypadków testowych oraz raportowanie defektów.
+### Status projektu
+W dokumentacji zapisano wyniki czterech scenariuszy logowania. Kolejne cztery scenariusze są przygotowane i oczekują na wykonanie. Szczegóły znajdują się w [rejestrze wykonania](Test-Execution/Test-Execution-Log.md).
 
-**Uwaga:** Repozytorium ma charakter edukacyjny. Statusy w rejestrze wykonania należy uzupełniać wyłącznie po faktycznym uruchomieniu testu. Nie oznaczaj testu jako PASS bez sprawdzenia rzeczywistego wyniku.
+**Uczciwość dokumentacji:** nie dodaję fikcyjnych defektów ani nie oznaczam niewykonanych testów jako zaliczonych. Brak zgłoszeń w Bug Log nie oznacza, że aplikacja jest wolna od błędów.
 
 ### Kontakt
 GitHub: https://github.com/sladkowskijakub8-prog
 
 ---
 
-<a id="en"></a>
-## 🇬🇧 Junior QA Tester Portfolio
+<a id="english"></a>
+## 🇬🇧 About this portfolio
 
-Hi! My name is Jakub, and I am developing my skills in **Manual Software Testing**. This repository contains practical exercises focused on web application testing.
+This repository presents my practical exercises in manual testing of the **SauceDemo** web application. It contains test cases, a test plan, execution results and defect-reporting documentation.
 
-### Repository contents
-- [Test Cases](Manual-Testing/Test-Cases/) – test scenarios for SauceDemo login functionality.
-- [Test Plan](Test-Plan/Test-Plan-SauceDemo.md) – scope, approach, environment and testing criteria.
-- [Test Execution Log](Test-Execution/Test-Execution-Log.md) – execution statuses and results.
-- [Bug Report Template](Bug-Reports/BUG-REPORT-TEMPLATE.md) – a reusable defect reporting structure.
+### Project scope
+- login with valid, invalid and empty credentials,
+- logout,
+- adding and removing products from the cart,
+- product sorting.
+
+### Documentation
+- [Test Cases](Manual-Testing/Test-Cases/) – 8 documented scenarios.
+- [Test Plan](Test-Plan/Test-Plan-SauceDemo.md) – objectives, scope, environment and approach.
+- [Test Execution Log](Test-Execution/Test-Execution-Log.md) – execution statuses and summary.
+- [Test Data](Test-Data/Test-Data-SauceDemo.md) – demo credentials and test inputs.
+- [Bug Report Template](Bug-Reports/BUG-REPORT-TEMPLATE.md) – reusable defect report structure.
+- [Bug Log](Bug-Reports/BUG-LOG.md) – confirmed defects register.
+
+### Practiced skills
+- writing test cases,
+- positive and negative testing,
+- functional form testing,
+- comparing expected and actual results,
+- defect reporting,
+- test documentation using Markdown and GitHub.
 
 ### Tools
-Manual Testing · Git · GitHub · Markdown · Google Chrome · SauceDemo
+Manual Testing · GitHub · Markdown · Google Chrome · SauceDemo
 
-### Testing scope
-Positive and negative testing, form validation, error messages, test case documentation and defect reporting.
+### Project status
+Four login scenarios have documented results. Four additional scenarios are prepared and awaiting execution. See the [Test Execution Log](Test-Execution/Test-Execution-Log.md) for details.
 
-**Note:** This is an educational portfolio. Update execution statuses only after actually running each test. Do not mark a test as PASS without verifying its actual result.
+**Documentation integrity:** no fictional defects or unexecuted tests are presented as completed.
 
-### Contact
 GitHub: https://github.com/sladkowskijakub8-prog
