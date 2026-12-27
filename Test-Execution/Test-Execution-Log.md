@@ -1,33 +1,39 @@
-# Test Execution Log – SauceDemo Login
+# Test Execution Log – SauceDemo
 
-## Informacje o przebiegu
+## Informacje
 - **Projekt:** SauceDemo
 - **Tester:** Jakub Sładkowski
-- **Data wykonania:** [uzupełnij datę]
-- **Środowisko:** [urządzenie, system i przeglądarka]
+- **Data wykonania:** nie została zapisana w pierwotnych notatkach
+- **Środowisko TC-001–TC-004:** Android / smartfon / Google Chrome (dokładne wersje nieudokumentowane)
 
 ## Wyniki
 
 | Test ID | Scenariusz | Status | Uwagi |
 |---|---|---|---|
-| TC-001 | Logowanie prawidłowymi danymi | NOT RUN | Uzupełnij po wykonaniu |
-| TC-002 | Logowanie nieprawidłowym hasłem | NOT RUN | Uzupełnij po wykonaniu |
-| TC-003 | Logowanie bez loginu | NOT RUN | Uzupełnij po wykonaniu |
-| TC-004 | Logowanie bez hasła | NOT RUN | Uzupełnij po wykonaniu |
+| [TC-001](../Manual-Testing/Test-Cases/TC-001-login.md) | Logowanie prawidłowymi danymi | PASS | W zapisanym wyniku wyświetliła się lista produktów. |
+| [TC-002](../Manual-Testing/Test-Cases/TC-002-invalid-password.md) | Logowanie nieprawidłowym hasłem | PASS | W zapisanym wyniku logowanie zostało odrzucone. |
+| [TC-003](../Manual-Testing/Test-Cases/TC-003-empty-username.md) | Logowanie bez loginu | PASS* | Zapisano brak możliwości zalogowania; dokładny tekst komunikatu nie został zanotowany. |
+| [TC-004](../Manual-Testing/Test-Cases/TC-004-empty-password.md) | Logowanie bez hasła | PASS* | Zapisano brak możliwości zalogowania; dokładny tekst komunikatu nie został zanotowany. |
+| [TC-005](../Manual-Testing/Test-Cases/TC-005-logout.md) | Wylogowanie | NOT RUN | Do wykonania |
+| [TC-006](../Manual-Testing/Test-Cases/TC-006-add-to-cart.md) | Dodanie produktu do koszyka | NOT RUN | Do wykonania |
+| [TC-007](../Manual-Testing/Test-Cases/TC-007-remove-from-cart.md) | Usunięcie produktu z koszyka | NOT RUN | Do wykonania |
+| [TC-008](../Manual-Testing/Test-Cases/TC-008-product-sorting.md) | Sortowanie produktów po cenie | NOT RUN | Do wykonania |
 
 ## Podsumowanie
-- PASS: 0
+- PASS: 4
 - FAIL: 0
 - BLOCKED: 0
 - NOT RUN: 4
 
+\* Dla TC-003 i TC-004 wynik potwierdza zablokowanie logowania, ale nie zawiera dokładnej treści komunikatu. Przy kolejnym uruchomieniu warto zapisać komunikat dosłownie i dołączyć zrzut ekranu.
+
 ## Defekty
-[Wpisz identyfikatory zgłoszonych błędów lub „Brak wykrytych defektów” po zakończeniu testów.]
+W repozytorium nie ma jeszcze potwierdzonych zgłoszeń. Zobacz [Bug Log](../Bug-Reports/BUG-LOG.md).
 
 ## Definicje statusów
-- PASS – wynik rzeczywisty zgodny z oczekiwanym.
-- FAIL – wynik rzeczywisty różni się od oczekiwanego; utwórz zgłoszenie błędu.
-- BLOCKED – nie można wykonać testu z powodu przeszkody.
-- NOT RUN – test nie został jeszcze wykonany.
+- **PASS** – wynik rzeczywisty spełnia kryteria oczekiwane.
+- **FAIL** – wynik rzeczywisty różni się od oczekiwanego; utwórz zgłoszenie błędu.
+- **BLOCKED** – testu nie można wykonać z powodu przeszkody.
+- **NOT RUN** – test nie został jeszcze wykonany.
 
-Nie oznaczaj testu jako PASS bez jego faktycznego wykonania.
+Nie oznaczaj testu jako PASS bez faktycznego wykonania i porównania wyniku.
