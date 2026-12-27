@@ -4,7 +4,7 @@
 - **Moduł:** Lista produktów
 - **Typ:** Funkcjonalny, pozytywny
 - **Priorytet:** Low
-- **Status wykonania:** NOT RUN
+- **Status wykonania:** PASS
 
 ## Cel
 Sprawdzenie, czy lista produktów może zostać posortowana według ceny rosnąco.
@@ -24,7 +24,7 @@ Sprawdzenie, czy lista produktów może zostać posortowana według ceny rosnąc
 Produkty są wyświetlone w kolejności od najniższej do najwyższej ceny.
 
 ## Rzeczywisty rezultat
-Nie wykonano.
+Tester potwierdził, że sortowanie produktów według ceny rosnąco zadziałało prawidłowo.
 
 ## Status
-NOT RUN
+PASS
