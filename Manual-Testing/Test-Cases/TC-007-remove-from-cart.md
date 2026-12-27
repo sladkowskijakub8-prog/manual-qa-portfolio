@@ -4,7 +4,7 @@
 - **Moduł:** Koszyk
 - **Typ:** Funkcjonalny, pozytywny
 - **Priorytet:** Medium
-- **Status wykonania:** NOT RUN
+- **Status wykonania:** PASS
 
 ## Cel
 Sprawdzenie, czy użytkownik może usunąć wcześniej dodany produkt z koszyka.
@@ -24,7 +24,7 @@ Sprawdzenie, czy użytkownik może usunąć wcześniej dodany produkt z koszyka.
 Produkt znika z listy koszyka, a licznik koszyka aktualizuje się zgodnie z liczbą pozostałych produktów.
 
 ## Rzeczywisty rezultat
-Nie wykonano.
+Tester potwierdził, że produkt został pomyślnie usunięty z koszyka.
 
 ## Status
-NOT RUN
+PASS
